@@ -1,33 +1,28 @@
 # Hypothesis & Success Metrics (Module 3)
 
-> **Module 3 · ★ Deliverable 3.** Repo file `03-analytics/hypothesis-and-metrics.md`, part of your submission.
-> Do the lab in the **Module 3 · Lab Guide** (linked from the Module 3 deck), then click **Copy as Markdown** and paste over this file, or click **Download .md** and upload the file here. Commit it either way.
-> It feeds the **Problem, Value & Hypothesis** slide of your Module 6 final deck.
-> Based on [qual + quant evidence], I believe that [solving X] for [persona] will result in [outcome], as measured by a [X%] change in [success metric]. I will protect [guardrail metric] and make a go/no-go decision after [decision window].
-
 ## Pre-work · Hypothesis check
-- **Role: who you are solving for (from Module 2):** _(not filled in)_
-- **Goal: what this user is ultimately trying to achieve:** _(not filled in)_
-- **Friction / moment of misery: the specific pain blocking their goal:** _(not filled in)_
-- **Current workaround: the external tool or manual process they rely on (Module 2):** _(not filled in)_
-- **Problem hook: your one-sentence framing of the business crisis (Module 1):** _(not filled in)_
-- **Value proposition: the outcome your initiative promised to deliver (Module 1):** _(not filled in)_
+- **Role , who you are solving for (from M2):** A frontline delivery driver who uses RouteLogic to manage stops and record deliveries while on the road.
+- **Goal , what this user is ultimately trying to achieve:** Complete the route quickly and accurately, even when conditions are busy or connectivity is poor.
+- **Friction / moment of misery , the specific pain blocking their goal:** Marking a stop delivered takes three screens, and core actions are buried. In the rain or with a package in hand, the workflow feels cumbersome.
+- **Current workaround , the external tool or manual process they rely on (M2):** Text the dispatcher instead of completing the delivery update in RouteLogic. Drivers also report keeping paper manifests as a backup.
+- **Problem Hook , your one-sentence framing of the business crisis (M1):** We must reduce the risk of enterprise customer churn by removing the administrative burden that slows frontline coordinators down.
+- **Value Proposition , the outcome your initiative promised to deliver (M1):** For frontline logistics coordinators and the enterprise teams that rely on them, we will make everyday workflows faster and simpler without sacrificing RouteLogic’s capabilities, because customers are already being drawn to leaner rivals.
 
 ## Read your data snapshots
-- **Funnel data: does it confirm your Module 2 friction point?:** _(not filled in)_
-- **Retention patterns: do they match the workaround your persona used?:** _(not filled in)_
-- **LTV gap and content mix: do they confirm the moment of misery your persona described?:** _(not filled in)_
-- **Tool adoption: does low adoption confirm your persona is burdened by tools they do not use?:** _(not filled in)_
-- **Workflow data: does it match the manual process you documented in Module 2?:** _(not filled in)_
-- **CSAT heatmap: which cell maps most directly to your persona's friction?:** _(not filled in)_
+- **Does the funnel data confirm your M2 friction point, or does it tell a different story? Note where the numbers align with the qualitative pain you found and where they diverge.:** _(not filled in)_
+- **Do the retention patterns align with the workaround your M2 persona used to find content? Note what the Mo. 0→1 drop suggests about the onboarding experience your persona described as frustrating.:** _(not filled in)_
+- **Does the LTV gap and the content mix (61% trending for Wanderers) confirm the moment of misery your persona described? Note which segment your persona is in and whether the data confirms their pain.:** _(not filled in)_
+- **Does the low adoption confirm your persona is burdened by tools they don’t use? Note whether the low scheduling adoption (42%) for coordinators matches your M2 moment of misery.:** Partly. Drivers use the core tools heavily—Live Dispatch Board (88%) and Route Optimizer (72%)—but adoption of AI Predictive ETAs is only 11%, suggesting that some headline functionality is not part of their everyday workflow. Coordinators’ 42% use of Shift Scheduling suggests a potential adoption gap, but it is not the same as the driver’s specific M2 frustration: the cumbersome three-screen “mark delivered” flow. The data supports a broader simplicity concern, but doesn’t show that unused tools directly cause that particular pain.
+- **Does the workflow data match the manual process or hack you documented in M2? Note whether the specific drop-offs or time gaps explain why your persona avoids the digital tool.:** It supports the broader complexity problem, but doesn’t directly verify the driver’s workaround. Coordinators spend 14.6 minutes on Compliance Checks versus a 3-minute benchmark, and the workflow drops from 71% at route assignment to 48% at compliance checks. That suggests substantial friction in the coordinator workflow. However, your M2 example is a driver texting dispatch because marking a delivery takes three screens; this snapshot measures coordinator tasks, so it doesn’t establish that those particular delays cause drivers to text.
+- **Look at the CSAT heatmap. Which specific cell most directly maps to your persona’s friction? Note how the NPS trend justifies the urgency of your M1 Problem Hook.:** The Driver × Compliance CSAT score of 2.8/5 is the closest listed signal of frontline friction, though it doesn’t measure the specific “mark delivered” flow. The Coordinator × Compliance score of 2.2/5 is even lower, highlighting a related but different user pain. The NPS decline and the increase in daily time lost to workarounds support the urgency of addressing complexity. The snapshot appears to show NPS falling from +18 to −12—a 30-point drop—but the current value is misformatted as “, 12,” so verify it before presenting.
 
 ## Step 3 · Craft your hypothesis
-- **Qualitative evidence (Module 2): the specific friction for your persona:** _(not filled in)_
-- **Quantitative evidence (Module 3): the metric or data point that confirms the pain, with the number:** _(not filled in)_
-- **Persona: role, goal and the friction you confirmed:** _(not filled in)_
-- **Problem you are solving: one sentence on the friction this initiative removes:** _(not filled in)_
-- **Strategic outcome: the behavior change you expect, and how it maps to retention, revenue or churn:** _(not filled in)_
-- **Primary success metric: the leading indicator that tells you the gap is closing:** _(not filled in)_
-- **Guardrail metric: the metric that must not drop:** _(not filled in)_
-- **Decision window: how much time or data before you scale, pivot or kill:** _(not filled in)_
-- **Your full hypothesis sentence: name the metric, the persona and the outcome:** _(not filled in)_
+- **Qualitative evidence (from M2) , quote the specific friction / moment of misery for your persona:** A driver said: “To mark a stop delivered I tap through three screens. In the rain, at a doorstep, with a package in one hand. I’ve started just texting my dispatcher instead.” BUG-2055 also labels this a top frontline complaint.
+- **Quantitative evidence (from M3) , name the metric or data point that confirms the pain; cite the number:** The closest driver-specific signal is Driver CSAT for Compliance: 2.8/5. Broader business urgency is reflected in 31 minutes lost daily to manual workarounds and accounts citing complexity as a churn reason rising from 1 of 8 to 4 of 5. Caveat: the snapshots do not directly measure the three-screen delivery flow or how often drivers text dispatch; those are hypotheses to validate.
+- **Persona , role, goal, and the friction you confirmed in the reconciliation steps:** A frontline delivery driver who wants to complete routes quickly and accurately. The confirmed qualitative friction is that recording a delivered stop takes three screens, so drivers may text dispatch instead. Coordinators are a separate, adjacent user group in the data.
+- **Problem you are solving , one sentence describing the specific friction this initiative removes:** Drivers face unnecessary effort recording completed deliveries, making RouteLogic cumbersome at the doorstep and encouraging status updates outside the app.
+- **Strategic outcome , what behaviour change do you expect, and how does it map to retention / revenue / churn?:** More drivers complete delivery updates accurately in RouteLogic rather than texting dispatch, improving frontline adoption and supporting enterprise retention. Retention impact is an expected downstream outcome, not yet proven by these snapshots.
+- **Primary success metric (initiative signal) , the leading indicator that tells you the gap is closing:** Establish a baseline, since the supplied data doesn’t include one; also track median time to mark a stop delivered.
+- **Guardrail metric (product signal) , the metric that must NOT drop; it protects your existing base:** river CSAT for Core Dispatch, currently 4.3/5, should not decline. This helps ensure simplifying delivery updates doesn’t harm a well-rated core experience.
+- **Decision window , how much time or data before you scale, pivot, or kill? minimum threshold to proceed?:** Run a 4–6 week driver pilot across a representative set of routes. Before launch, baseline in-app completion, time per update, and dispatcher-text workarounds. Scale only if in-app completion improves and task time or workarounds decrease, with Core Dispatch CSAT holding at or above 4.3/5; otherwise investigate or revise the approach. These are proposed decision criteria, not thresholds supplied by the snapshots.
+- **Draft your full hypothesis sentence , one to three sentences; quote the metric, name the persona, name the outcome:** Based on the driver’s report that marking a stop delivered takes three screens, plus the 2.8/5 Driver Compliance CSAT and 31 minutes lost daily to manual workarounds, I believe that simplifying delivery updates for frontline drivers will increase the share of completed stops recorded in RouteLogic, as measured against a baseline. I will protect Driver Core Dispatch CSAT (currently 4.3/5) and make a go/no-go decision after a 4–6 week pilot.
